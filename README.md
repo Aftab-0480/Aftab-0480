@@ -18,7 +18,7 @@
 - 🎓 3rd Year Computer Science Student at IIIT Bhagalpur.
 - 💻 Interested in Software Development and Backend Engineering.
 - 🚀 Love building applications and exploring new technologies.
-- 🌱 Currently exploring Backend Development, Redis and System Design.
+- 🌱 Currently exploring Backend Development, Redis and Machine Learning.
 - 🧠 Practicing Data Structures and Algorithms.
 - 🎯 Focused on learning, building, and improving every day.
 
