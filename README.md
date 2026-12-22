@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋 I'm Aftab Alam</h1>
-<h3 align="center">Computer Science Student | Developer | Tech Enthusiast</h3>
+<h3 align="center">Computer Science Student</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Projects+and+Learning+Every+Day;Exploring+Backend+Development;Always+Learning+Something+New" />
@@ -8,9 +8,7 @@
 
 
 <p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"
-       width="420"
-       alt="Programmer coding animation"/>
+  <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="420" />
 </p>
 
 ---
