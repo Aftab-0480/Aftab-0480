@@ -8,7 +8,8 @@
 
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750999-42ff8a64-dad8-4772-9648-849968543991.gif" width="420" />
+  <img src="https://raw.githubusercontent.com/Aftab-0480/gif-terminal/main/output.gif"
+       width="600" />
 </p>
 
 ---
