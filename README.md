@@ -8,10 +8,10 @@
 
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Aftab-0480/gif-terminal/main/output.gif"
-       width="600" />
+  <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8"
+       width="420"
+       alt="Mario Coder Animation"/>
 </p>
-
 ---
 
 ### 👨‍💻 About Me
