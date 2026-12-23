@@ -1,59 +1,39 @@
+# 👋 Hi, I'm Aftab Alam
 
-<h1 align="center">Hi I'm Aftab Alam </h1>
+<h1 align="center">Hi I'm Aftab Alam</h1>
+
 <h3 align="center">
   ╔══════════════════╗<br>
   ║  WELCOME (⌐■_■)  ║<br>
   ╚══════════════════╝
 </h3>
 
-
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500">
+  <img src="https://user-images.githubusercontent.com/74038190/212750155-3ceddfbd-19d3-40a3-87af-8d329c8323c4.gif" width="500" alt="Coding Animation"/>
 </p>
 
 ### 👨‍💻 About Me
 
 - 🎓 3rd Year Computer Science Student at IIIT Bhagalpur.
+- 💻 Interested in Backend Development, Software Engineering and Machine Learning.
+- 🚀 Always learning, building projects and exploring new technologies.
 
 ---
 
-### 🛠️ Languages and Technologies
+### ⚡ Tech Stack
 
-### 💻 Languages
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=cpp,python,java,js,html,css,react,nodejs,express,mongodb,mysql,postgres,redis,git,github,vscode,postman,docker&theme=dark&perline=6&size=55" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js](https://skillicons.dev/icons?i=c,cpp,java,python,js)" />
-\</p>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="55" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="55" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="55" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="55" />
+</p>
 
-### 🎨 Frontend Development
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
-\</p>
-
-### ⚙️ Backend Development
-
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
-
-### 🗄️ Databases
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis)" />
-\</p>
-
-### 🧰 Tools & Platforms
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)" />
-\</p>
-
-### 🤖 Machine Learning & Data Science
-
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)" />
-\</p>
-
-
+---
 ### 📊 GitHub Statistics
 
 <p align="center">
