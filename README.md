@@ -19,11 +19,40 @@
 
 ### 🛠️ Languages and Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,java,html,css,js,nodejs,express,mongodb,redis,git,github,vscode" />
-</p>
+### 💻 Languages
 
----
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=c,cpp,java,python,js](https://skillicons.dev/icons?i=c,cpp,java,python,js)" />
+\</p>
+
+### 🎨 Frontend Development
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" /> \</p>
+
+### 🗄️ Databases
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis](https://skillicons.dev/icons?i=mongodb,mysql,postgres,redis)" />
+\</p>
+
+### 🧰 Tools & Platforms
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker](https://skillicons.dev/icons?i=git,github,vscode,postman,docker)" />
+\</p>
+
+### 🤖 Machine Learning & Data Science
+
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib](https://skillicons.dev/icons?i=numpy,pandas,sklearn,matplotlib)" />
+\</p>
+
 
 ### 📊 GitHub Statistics
 
