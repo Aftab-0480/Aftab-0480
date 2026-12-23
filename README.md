@@ -1,10 +1,7 @@
 
-<h1 align="center">Hi 👋 I'm Aftab Alam</h1>
-<h3 align="center">Computer Science Student</h3>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Building+Projects+and+Learning+Every+Day;Exploring+Backend+Development;Always+Learning+Something+New" />
-</p>
+<h1 align="center">Hi I'm Aftab Alam </h1>
+<h3 align="center">Welcome <img width="480" height="400" alt="Season5NbcGIFbyTheOffice" src="https://github.com/user-attachments/assets/e57e2e90-1be6-4e19-ae3d-d962332f8f08" />
+</h3>
 
 
 <p align="center">
@@ -21,11 +18,6 @@
 ### 👨‍💻 About Me
 
 - 🎓 3rd Year Computer Science Student at IIIT Bhagalpur.
-- 💻 Interested in Software Development and Backend Engineering.
-- 🚀 Love building applications and exploring new technologies.
-- 🌱 Currently exploring Backend Development, Redis and Machine Learning.
-- 🧠 Practicing Data Structures and Algorithms.
-- 🎯 Focused on learning, building, and improving every day.
 
 ---
 
