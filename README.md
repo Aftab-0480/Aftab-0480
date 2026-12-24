@@ -51,10 +51,15 @@
 
 <p align="center">
   <a href="https://github.com/Aftab-0480">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://cdn.simpleicons.org/github/white" width="35" />
   </a>
+  &nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.icons8.com/ios-filled/50/0A66C2/linkedin.png" width="35" />
+</a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.instagram.com/aftab0480/">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="35" />
   </a>
 </p>
 
